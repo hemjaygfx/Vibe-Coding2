@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Coding 2 - Product Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <header class="top-bar fade-in">
+    <div>
+      <p class="eyebrow">Product Showcase</p>
+      <h1>Featured Tech Picks</h1>
+    </div>
+
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark theme" type="button">
+      <span class="toggle-icon" aria-hidden="true">🌞</span>
+      <span class="toggle-text">Light Mode</span>
+    </button>
+  </header>
+
+  <main class="gallery" aria-label="Product gallery">
+    <article class="card fade-in" style="--delay: 0.05s">
+      <div class="card-badge">New</div>
+      <h2>Nova Headphones</h2>
+      <p>Adaptive noise canceling with spatial audio and 40-hour battery life.</p>
+      <div class="card-footer">
+        <span class="price">$149</span>
+        <button class="buy-btn" type="button">View Product</button>
+      </div>
+    </article>
+
+    <article class="card fade-in" style="--delay: 0.15s">
+      <div class="card-badge">Popular</div>
+      <h2>Pulse Smartwatch</h2>
+      <p>Track health, workouts, and calls on a crisp AMOLED display.</p>
+      <div class="card-footer">
+        <span class="price">$199</span>
+        <button class="buy-btn" type="button">View Product</button>
+      </div>
+    </article>
+
+    <article class="card fade-in" style="--delay: 0.25s">
+      <div class="card-badge">Limited</div>
+      <h2>Aero Speaker</h2>
+      <p>Portable 360-degree sound with deep bass and waterproof build.</p>
+      <div class="card-footer">
+        <span class="price">$129</span>
+        <button class="buy-btn" type="button">View Product</button>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
